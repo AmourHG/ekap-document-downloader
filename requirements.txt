@@ -1,0 +1,5 @@
+tls-client
+beautifulsoup4
+Pillow
+google-generativeai
+
